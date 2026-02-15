@@ -1,0 +1,357 @@
+Q: Barangay
+A: The smallest administrative division of the Philippines.
+
+---
+
+Q: _ad patres_
+A: gone to his fathers, died
+
+---
+
+Q: _obiter dicta_
+A: Things said in passing.
+
+---
+
+Q: _pro forma_
+A: Perfunctorily, for the sake of procedure or politeness.
+
+---
+
+Q: _sotto voce_
+A: quietly
+
+---
+
+Q: abstemious
+A: indulging in moderation
+
+---
+
+Q: anastylosis
+A: The reconstruction of archaeological ruins from the remaining fragments.
+
+---
+
+Q: antinomian
+A: Rejecting laws and moral codes.
+
+---
+
+Q: antiparallel
+A: going in opposite directions
+
+---
+
+Q: badelaire
+A: A short sword with a heavy, curved blade; and S-shaped quillons.
+
+---
+
+Q: badinage
+A: banter
+
+---
+
+Q: barbican
+A: A tower at the entrance to a castle or fortress.
+
+---
+
+Q: burgeon
+A: a bud, sprout, or shoot
+
+---
+
+Q: bête noire
+A: Literally “black beast”; figuratively, an object of aversion.
+
+---
+
+Q: chancel
+A: The part of a church near the altar, separated from the nave by a barrier.
+
+---
+
+Q: corbel
+A: A projection jutting out from a wall.
+
+---
+
+Q: cupidity
+A: greed
+
+---
+
+Q: cynosure
+A: A focal point of attention and admiration.
+
+---
+
+Q: desultory
+A: disappointing
+
+---
+
+Q: dispositive
+A: Relating to a final judgement or determination.
+
+---
+
+Q: dowdy
+A: Unfashionably dressed.
+
+---
+
+Q: epigram
+A: A short, witty saying.
+
+---
+
+Q: epigraph
+A: A quotation at the beginning of a book.
+
+---
+
+Q: facile
+A: superficial
+
+---
+
+Q: feckless
+A: purposeless/unskilled
+
+---
+
+Q: fen
+A: A swamp or mire.
+
+---
+
+Q: flense
+A: To strip the blubber or skin from an animal.
+
+---
+
+Q: gallipot
+A: A small pot used by apothecaries to hold medicines.
+
+---
+
+Q: glyptic art
+A: The art of carving small gemstones.
+
+---
+
+Q: grandam
+A: grandmother
+
+---
+
+Q: hauberk
+A: A coat of mail.
+
+---
+
+Q: hereunder
+A: Under this
+
+---
+
+Q: hieratic
+A: of or pertaining to priests
+
+---
+
+Q: hypostatize
+A: to treat something abstract as concrete
+
+---
+
+Q: imbricate
+A: to overlap
+
+---
+
+Q: impecunious
+A: Lacking money
+
+---
+
+Q: insouciance
+A: indifference/nonchalance
+
+---
+
+Q: inveigle
+A: To convince through lies and flattery.
+
+---
+
+Q: loquacious
+A: Talkative.
+
+---
+
+Q: machicolation
+A: A hole on the floor of a corbel, through which stones can be thrown at attackers.
+
+---
+
+Q: manacle
+A: shackles
+
+---
+
+Q: mantic
+A: prophetic
+
+---
+
+Q: meretricious
+A: Apparently attractive but lacking real value
+
+---
+
+Q: mojibake
+A: Corrupted text resulting from using the wrong character decoding.
+
+---
+
+Q: nicodemite
+A: Someone suspected of misrepresenting their religious beliefs.
+
+---
+
+Q: outré
+A: extravagant
+
+---
+
+Q: panentheism
+A: The idea that God is everywhere, but also transcends the material universe.
+
+---
+
+Q: particoloured
+A: many-coloured
+
+---
+
+Q: pluperfect
+A: more than perfect/ideal
+
+---
+
+Q: prosaic
+A: like prose, matter of fact, lacking poetry
+
+---
+
+Q: protean
+A: frequently changing
+
+---
+
+Q: quillon
+A: Another word for the crossguard of a sword.
+
+---
+
+Q: redolent
+A: Having the smell of something, suggestive
+
+---
+
+Q: sangfroid
+A: composure/coolness
+
+---
+
+Q: sanguine
+A: optimistic
+
+---
+
+Q: sere
+A: dried up
+
+---
+
+Q: serried
+A: standing close together
+
+---
+
+Q: sexton
+A: A church official who looks after a church and its graveyard.
+
+---
+
+Q: slovenly
+A: An untidy, unkempt person.
+
+---
+
+Q: spavined
+A: Lame, old, worn-out.
+
+---
+
+Q: stolid
+A: Calm, dependable.
+
+---
+
+Q: sully
+A: To soil something.
+
+---
+
+Q: threadbare
+A: (of clothing) worn out
+
+---
+
+Q: trabant
+A: satellite/follower
+
+---
+
+Q: upbraid
+A: To criticize severely.
+
+---
+
+Q: valetudinarian
+A: Hypochondriacal.
+
+---
+
+Q: vehmic
+A: Of or relating to the Vehm, a medieval German secret court.
+
+---
+
+Q: vitiate
+A: To reduce the effectiveness of something.
+
+---
+
+Q: voir dire
+A: A preliminary examination of a juror or witness.
+
+---
+
+Q: wane
+A: To diminish.
+
+---
+
+Q: wax (verb)
+A: to grow
+
+---
+
+Q: wherefore
+A: why / therefore

@@ -1,0 +1,230 @@
+C:
+For a great deal is said about the forms of the gods, and about their locality, dwelling-places, and mode of life, and these points are disputed with the utmost difference of opinion among philosophers.
+
+— [Cicero], [_On the Nature of the Gods_]
+
+---
+
+C:
+For you live like sea birds, with your homes dispersed, like the Cyclades, across the surface of the water.
+
+— [Cassiodorus]
+
+---
+
+C:
+He had already adorned the supercelestial region with Intelligences, infused the heavenly globes with the life of immortal souls.
+
+— [Giovanni Pico], [_Oration on the Dignity of Man_]
+
+---
+
+C:
+We have made thee neither of heaven or of earth, neither mortal nor immortal, so that with freedom of choice and with honor, as though the maker and moulder of thyself, thou mayest fashion thyself in whatever shape thou shalt prefer.
+
+— [Giovanni Pico], [_Oration on the Dignity of Man_]
+
+---
+
+C:
+Thus he acquired not alone the Torah and the seventy tongues, but also the language of beasts and birds.
+
+— [_The Legends of the Jews_], [Louis Ginzberg]
+
+---
+
+C:
+How could I deny that I have these hands and body, without being classed among those persons in a state of insanity, who assert that they are princes when in the greatest poverty, that they are clothed in purple when destitute of any covering, that their heads are made of clay, and their bodies made of glass?
+
+— [René Descartes], [_Meditations_]
+
+---
+
+C:
+Practical men who believe themselves to be quite exempt from any intellectual influence, are usually the slaves of some defunct economist. Madmen in authority, who hear voices in the air, are distilling their frenzy from some academic scribbler of a few years back.
+
+— [John Maynard Keynes]
+
+---
+
+C:
+Though philosophy is carried on as a coercive activity, the penalty philosophers wield is, after all, rather weak. If the other person is willing to bear the label of “irrational” or “having the worse arguments,” he can skip away happily maintaining his previous belief. He will be trailed, of course, by the philosopher furiously hurling philosophical imprecations: “What do you mean, you’re willing to be irrational? You shouldn’t be irrational because…” And although the philosopher is embarrassed by his inability to complete this sentence in a noncircular fashion—he can only produce reasons for accepting reasons—still, he is unwilling to let his adversary go.
+
+— [Robert Nozick]
+
+---
+
+C:
+Perhaps the first pyramids were the piles of stones that entombed people who were stoned to death.
+
+— [Peter Thiel]
+
+---
+
+C:
+And the words slide into the slots ordained by syntax, and glitter as with atmospheric dust with those impurities which we call meaning.
+
+— [Anthony Burgess]
+
+---
+
+C:
+Let's withdraw;
+
+And meet the time as it seeks us.
+
+— [Shakespeare], [_Cymbeline_]
+
+---
+
+C:
+[And thus I clothe my naked villany]
+
+[With old odd ends stolen out of holy writ;]
+
+[And seem a saint, when most I play the devil.]
+
+— [Shakespeare], [_Richard III_]
+
+---
+
+C:
+Now all are fled,
+
+Save only the gods
+
+— [Shakespeare], [_Timon of Athens_]
+
+---
+
+C:
+Seek not my name.
+
+— [Shakespeare], [_Timon of Athens_]
+
+---
+
+C:
+If the brain were so simple we could understand it, we would be so simple we couldn't.
+
+— [Emerson Pugh]
+
+---
+
+C:
+The spider weaves the curtains in Caesar's palace;
+
+The owl calls the watches upon the dome of Afrasiab.
+
+— [Anvari]
+
+---
+
+C:
+L'hydre Univers tordant son corps écaillé d'astres
+
+— [Victor Hugo], [_Les Contemplations_]
+
+---
+
+C:
+For us humanity was a distant goal toward which all men were moving, whose image no one knew, whose laws were nowhere written down.
+
+— [Hermann Hesse], [_Demian_]
+
+---
+
+C:
+The whole of the developments and operations of analysis are now capable of being executed by machinery.
+
+— [Charles Babbage], [_Passages from the Life of a Philosopher_]
+
+---
+
+C:
+I am apt to think, if we knew what it was to be an angel for one hour, we should return to this world, though it were to sit on the brightest throne in it, with vastly more loathing and reluctance than we would now descend into a loathsome dungeon or sepulchre.
+
+— [George Berkeley]
+
+---
+
+C:
+I was given to understand that She manipulated whole sciences and thought systems as I might string words into a sentence. But Her 'sentences' were as huge and profound as the utterances of the universe itself.
+
+— [David Zindell], [_Neverness_]
+
+---
+
+C:
+Mortal man does not know how the universe and all that it contains may appear to a superhuman intelligence. Perhaps such an exalted mind is in a position to elaborate a coherent and comprehensive monistic interpretation of all phenomena.
+
+— [Ludwig von Mises], [_Theory and History_]
+
+---
+
+C:
+There are wavelengths that people cannot see, there are sounds that people cannot hear, and maybe computers have thoughts that people cannot think.
+
+— [Richard Hamming]
+
+---
+
+C:
+Some thinkers suppose that the motion of bodies of that size must produce a noise, since on our earth the motion of bodies far inferior in size and in speed of movement has that effect.
+
+Also, when the sun and the moon, they say, and all the stars, so great in number and in size, are moving with so rapid a motion, how should they not produce a sound immensely great?
+
+Starting from this argument and from the observation that their speeds, as measured by their distances, are in the same ratios as musical concordances, they assert that the sound given forth by the circular movement of the stars is a harmony.
+
+Since, however, it appears unaccountable that we should not hear this music, they explain this by saying that the sound is in our ears from the very moment of birth and is thus indistinguishable from its contrary silence, since sound and silence are discriminated by mutual contrast.
+
+What happens to men, then, is just what happens to coppersmiths, who are so accustomed to the noise of the smithy that it makes no difference to them.
+
+— [Aristotle], [_On the Heavens_]
+
+---
+
+C:
+Neither dreamt sand can kill me, nor are there dreams within dreams.
+
+— [Jorge Luis Borges], [_La Escritura del Dios_]
+
+---
+
+C:
+Forsake thy cage,
+
+Thy rope of sands
+
+— [George Herbert], [_The Collar_]
+
+---
+
+It is unworthy of excellent men to lose hours like slaves in the labour of calculations
+which could safely be relegated to anyone else if machines were used.
+
+— [Leibniz]
+
+---
+
+By relieving the brain of all unnecessary work, a good notation sets it free to concentrate on more advanced problems, and, in effect, increases the mental power of the race.
+
+— [Alfred North Whitehead]
+
+---
+
+God made the integers, all the rest is the work of man.
+
+— [Leopold Kronecker]
+
+---
+
+When it is useful to them, men can believe a theory of which they know nothing more than its name. 
+
+— [Vilfredo Pareto]
+
+---
+
+Asia begins at the Landstrasse.
+
+— Metternich
