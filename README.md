@@ -7,5 +7,8 @@ My collection of flashcards, using [hashcards]. A large portion of them are take
 Work on a specific deck :
 ```bash
 cd flashcards/Cards/
+hashcards drill --from-deck=HistoireEfrei
+hashcards drill --from-deck=HistoireEfrei
 hashcards drill --from-deck=Spanish
+hashcards drill --from-deck=Catalan
 ```
