@@ -1,3 +1,6 @@
 stats.json
 .DS_Store
 hashcards.db
+.direnv/
+.pre-commit-config.yaml
+
